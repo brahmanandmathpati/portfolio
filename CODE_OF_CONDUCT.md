@@ -19,7 +19,7 @@ inappropriate in a professional setting.
 ## Enforcement
 
 Report problems privately to the maintainer through the contact details on the
-[live site](https://personal-portfolio-brahma15.vercel.app/#contact). The maintainer may edit or remove comments, commits and issues that
+[live site](https://portfolio-one-fawn-ofar2z44rv.vercel.app/#contact). The maintainer may edit or remove comments, commits and issues that
 break this code, and may block repeat offenders.
 
 This code is adapted from the [Contributor Covenant](https://www.contributor-covenant.org), version 2.1.
