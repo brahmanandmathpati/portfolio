@@ -1,152 +1,220 @@
 <div align="center">
 
+<img src="docs/screenshots/hero.jpg" alt="Portfolio hero: big orange PORTFOLIO lettering, portrait, name and animated agent cursors" width="100%">
+
 # Brahmanand Mathpati · Portfolio
 
-**A dark, bold-type portfolio where a swarm of animated "agent" cursors builds the page in front of you.**
+### Watch a swarm of AI "agent" cursors build my portfolio, live, as you scroll.
 
-[![Live site](https://img.shields.io/badge/live-site-f2431e?style=flat-square)](https://personal-portfolio-brahma15.vercel.app)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE)
-[![CI](https://img.shields.io/github/actions/workflow/status/brahmanandmathpati/portfolio/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/brahmanandmathpati/portfolio/actions)
-![Dependencies](https://img.shields.io/badge/dependencies-0-3ddc84?style=flat-square)
-![Vanilla](https://img.shields.io/badge/HTML%20·%20CSS%20·%20JS-vanilla-060606?style=flat-square)
+<p>
+  <a href="https://portfolio-one-fawn-ofar2z44rv.vercel.app"><img src="https://img.shields.io/badge/%E2%96%B6%20Live%20site-open-f2431e?style=for-the-badge" alt="Live site"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-4aa8ff?style=for-the-badge" alt="MIT license"></a>
+  <a href="https://github.com/brahmanandmathpati/portfolio/actions"><img src="https://img.shields.io/github/actions/workflow/status/brahmanandmathpati/portfolio/ci.yml?branch=main&style=for-the-badge&label=CI" alt="CI status"></a>
+</p>
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel">
+  <img src="https://img.shields.io/badge/dependencies-0-3ddc84?style=flat-square" alt="Zero dependencies">
+  <img src="https://img.shields.io/badge/build%20step-none-8b8880?style=flat-square" alt="No build step">
+</p>
 
-[**View the live site →**](https://personal-portfolio-brahma15.vercel.app)
+**[Live site](https://portfolio-one-fawn-ofar2z44rv.vercel.app)** ·
+**[Projects](https://portfolio-one-fawn-ofar2z44rv.vercel.app/#work)** ·
+**[Contact](https://portfolio-one-fawn-ofar2z44rv.vercel.app/#contact)** ·
+**[Report a bug](https://github.com/brahmanandmathpati/portfolio/issues/new/choose)**
 
 </div>
 
 ---
 
-## About
+## 👋 About
 
-This is the personal portfolio of **Brahmanand Mathpati**, a final-year B.Tech CSE (AI) student looking
-for Data Analyst, Data Scientist and AI Engineer internships. It showcases five data and ML projects,
-experience, education and certifications.
+I'm **Brahmanand Mathpati**, a final-year B.Tech CSE (AI) student. I build end-to-end data and ML
+projects, from messy CSVs and pipelines to models, dashboards and LLM tools. I'm looking for
+**Data Analyst, Data Scientist and AI Engineer internships** and I'm open to relocating anywhere in India.
 
-The page is built as a small piece of theatre: as you scroll, named cursors fly to each element, draw a
-blue selection frame around it, and the element is "built" by typing it out or fading it in. It is plain
-HTML, CSS and JavaScript with **no framework, no build step and no dependencies**.
+This repository is my portfolio site. Instead of a static page, the site **performs its own build**:
+twelve named cursors fly to each element, draw a blue selection frame around it, and the element types
+itself out or fades in, like watching a team of agents ship a website in real time.
 
-## Features
+<div align="center">
+<img src="docs/screenshots/projects.jpg" alt="Featured projects section being built by agent cursors" width="100%">
+</div>
 
-- **Agent build sequence.** Twelve named cursors with spring physics and motion blur, selection frames with
-  size labels and handles, a build queue and a boot screen.
-- **Rich but tasteful motion.** Scroll-progress rail, hero parallax, follower ring, magnetic buttons, card
-  spotlight, a scroll-driven outline-lettering strip, click sparks and a typing role line.
-- **Contact that works.** Copy-to-clipboard email, plus LinkedIn, GitHub and resume links.
-- **Accessible.** Semantic landmarks, a skip link, visible focus states, full text for every typed heading
-  (screen readers get the whole string) and full `prefers-reduced-motion` support.
-- **Controllable.** A dock toggle turns the agents off at any time. Fewer agents run on small screens.
-- **Fast.** One image, animations on `transform` and `opacity`, no JavaScript libraries.
-- **Secure by default.** A strict Content-Security-Policy and hardened response headers (see [Security](#security)).
+## ✨ Highlights
 
-## Tech stack
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🤖 Agent build sequence</h3>
+      Twelve cursors (Layout, Typeset, Palette, Copy, Motion, Deploy and more) with spring physics,
+      motion blur, selection frames, size labels and a build queue that follows your scroll.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎬 Motion with taste</h3>
+      Scroll-progress rail, hero parallax, magnetic buttons, card spotlight, a scroll-driven
+      outline-lettering strip, click sparks and a typing role line.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h3>♿ Accessible by design</h3>
+      Skip link, semantic landmarks, visible focus, full <code>aria-label</code> text for every
+      typed heading and complete <code>prefers-reduced-motion</code> support.
+    </td>
+    <td valign="top">
+      <h3>🔒 Secure by default</h3>
+      Strict Content-Security-Policy, HSTS, clickjacking protection and no third-party scripts,
+      cookies, trackers or forms.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h3>⚡ Zero dependencies</h3>
+      Plain HTML, CSS and JavaScript. No framework, no bundler, no <code>node_modules</code>.
+      Clone it and open it.
+    </td>
+    <td valign="top">
+      <h3>🎛️ You're in control</h3>
+      A dock toggle switches the agents off at any time, and small screens run fewer agents.
+    </td>
+  </tr>
+</table>
 
-| Layer | Choice |
-| --- | --- |
-| Markup | HTML5 |
-| Styling | CSS3 (custom properties, grid, `translate` and `mask`) |
-| Behaviour | Vanilla JavaScript, `IntersectionObserver`, Web Animations API |
-| Fonts | Anton, Inter and JetBrains Mono from Google Fonts |
-| Hosting | Vercel (static) |
+## 🧠 How the agents build the page
 
-## Project structure
-
-```text
-.
-├── index.html                 # the page
-├── css/
-│   ├── style.css              # base design: colours, type, layout, sections
-│   └── motion.css             # extra animation and contact-detail styles (optional)
-├── js/
-│   ├── init.js                # pre-paint flag for JS / reduced motion
-│   ├── app.js                 # agent cursors, selection frames, build queue
-│   └── motion.js              # parallax, ring, sparks, copy buttons (optional)
-├── assets/
-│   └── portrait.png           # transparent cut-out portrait
-├── vercel.json                # security headers and caching
-├── robots.txt
-├── .well-known/security.txt
-├── .github/                   # CI, Dependabot, issue and PR templates, CODEOWNERS
-├── LICENSE, NOTICE.md         # MIT for the code; personal content excluded
-├── SECURITY.md, CONTRIBUTING.md, CODE_OF_CONDUCT.md, CHANGELOG.md
-└── README.md
+```mermaid
+flowchart LR
+    A[Element scrolls<br>into view] --> B[Build queue<br>sorted top to bottom]
+    B --> C[Two free agents<br>fly to the element]
+    C --> D[Blue selection frame<br>grows with size label]
+    D --> E{Element type}
+    E -->|Heading| F[Types out<br>letter by letter]
+    E -->|Anything else| G[Fades in<br>from a blur]
+    F --> H[Frame fades,<br>agents released]
+    G --> H
 ```
 
-`motion.css` and `motion.js` are independent of the base files. Delete both (and their two tags in
-`index.html`) to remove every extra effect and keep only the core agent sequence.
+Every element marked with `data-build` joins the queue when it appears. Text marked with `data-type`
+types itself, and everything else fades in. With reduced motion or the agents switched off, content
+simply appears.
 
-## Getting started
+## 🗂️ What's on the site
 
-You only need a static file server.
+| Section | What you'll find |
+| --- | --- |
+| **Hero** | Name, role, a typing "Aspiring Data Analyst / Data Scientist / AI Engineer" line, stats |
+| **Featured projects** | Self-Learning AI Agent, QuickBite, System Capacity & Care Load Analytics, TeleConnect Churn, EduPro Learner Analytics |
+| **About** | How I work, and the skills I can defend in an interview |
+| **Journey** | Data Analyst internship, AWS Cloud Club Technical Head, B.Tech CSE (AI) |
+| **Certifications** | AWS AI Practitioner Challenge, AWS Cloud Practitioner Essentials, Intro to Generative AI, OCI AI Foundations |
+| **Contact** | Email (one-click copy), LinkedIn, GitHub and resume |
+
+## 📁 Project structure
+
+```text
+portfolio/
+├── index.html                  # the page
+├── css/
+│   ├── style.css               # design system: colours, type, layout, sections
+│   └── motion.css              # extra animations and contact styles (optional)
+├── js/
+│   ├── init.js                 # pre-paint flag for JS / reduced motion
+│   ├── app.js                  # agent cursors, selection frames, build queue
+│   └── motion.js               # parallax, ring, sparks, copy buttons (optional)
+├── assets/
+│   └── portrait.png            # transparent cut-out portrait
+├── docs/screenshots/           # images used in this README
+├── vercel.json                 # security headers and caching
+├── robots.txt
+├── .well-known/security.txt
+└── .github/                    # CI, Dependabot, issue and PR templates
+```
+
+> `motion.css` and `motion.js` are fully independent. Delete them (and their two tags in `index.html`)
+> to keep only the core agent sequence.
+
+## 🚀 Quick start
 
 ```bash
 git clone https://github.com/brahmanandmathpati/portfolio.git
 cd portfolio
 
-# pick one
-python -m http.server 4173
-npx serve .
+python -m http.server 4173     # or: npx serve .
 ```
 
-Then open <http://localhost:4173>.
+Open **<http://localhost:4173>**. That's it: no install, no build.
 
-## Make it your own
+## 🎨 Make it your own
 
-1. **Content.** Edit the text, project cards, experience and certifications in `index.html`.
-2. **Photo.** Replace `assets/portrait.png` with your own **transparent PNG** at about 4:5 (for example 900 × 1125),
-   cropped from the head to the hips. A plain, evenly lit background makes a cleaner cut-out.
-3. **Colours and fonts.** Change the variables at the top of `css/style.css`:
-   ```css
-   :root { --bg: #060606; --accent: #f2431e; --blue: #4aa8ff; /* ... */ }
-   ```
-4. **Agents.** Rename or recolour the cursors in the `AGENTS` array at the top of `js/app.js`.
-5. **Typing role line.** Edit `PHRASES` in `js/motion.js`.
-6. **Links and metadata.** Update the contact links, `<title>`, description and Open Graph tags in `index.html`,
-   and `Contact`, `Canonical` and `Policy` in `.well-known/security.txt`.
+| Change | Where |
+| --- | --- |
+| Text, projects, experience, certifications | `index.html` |
+| Photo (transparent PNG, about 4:5, head to hips) | `assets/portrait.png` |
+| Colours and fonts | variables at the top of `css/style.css` |
+| Agent names and colours | `AGENTS` array in `js/app.js` |
+| Typing role line | `PHRASES` in `js/motion.js` |
+| Page title, description, Open Graph, canonical URL | `<head>` of `index.html` |
 
-Please read [NOTICE.md](NOTICE.md) as well: the code is MIT, but the photo and personal content are not.
+```css
+:root {
+  --bg: #060606;      /* background */
+  --accent: #f2431e;  /* orange */
+  --blue: #4aa8ff;    /* selection frames */
+}
+```
 
-## Deployment
+> **Note:** the code is MIT-licensed, but my photo and personal content are not. Replace them before you
+> publish your own version. See [NOTICE.md](NOTICE.md).
 
-The site is static, so any static host works. With Vercel:
+## ☁️ Deploy
+
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fbrahmanandmathpati%2Fportfolio)
+
+Or from the command line:
 
 ```bash
 npm i -g vercel
 vercel deploy --prod
 ```
 
-`vercel.json` applies the security headers and long-term caching for `assets/`. On another host, copy those
-headers into its configuration.
+Any static host works. `vercel.json` carries the security headers, so copy them if you deploy elsewhere.
 
-## Security
+## 🔒 Security
 
-- No backend, forms, cookies, analytics or third-party scripts: the site collects nothing from visitors.
-- A strict **Content-Security-Policy** allows scripts only from the site itself.
-- HSTS, `X-Content-Type-Options`, `X-Frame-Options`, `Referrer-Policy`, `Permissions-Policy` and
-  `Cross-Origin-Opener-Policy` are set in `vercel.json`.
-- External links use `rel="noopener noreferrer"`.
+| Protection | Setting |
+| --- | --- |
+| Content-Security-Policy | scripts from the site only; fonts from Google Fonts only |
+| Strict-Transport-Security | 2 years, subdomains included |
+| Clickjacking | `X-Frame-Options: DENY` and `frame-ancestors 'none'` |
+| MIME sniffing | `X-Content-Type-Options: nosniff` |
+| Browser features | camera, microphone, location, payment and USB disabled |
+| Data collected | none: no cookies, analytics, trackers or forms |
 
-To report a vulnerability, see [SECURITY.md](SECURITY.md).
+Found a vulnerability? Please report it privately. See [SECURITY.md](SECURITY.md).
 
-## Accessibility and performance
+## 🤝 Contributing
 
-- Typed text keeps its full string in an `aria-label`, so assistive technology never reads it letter by letter.
-- With `prefers-reduced-motion: reduce`, or with the dock toggle off, content appears at once: no cursors,
-  no typing and no parallax.
-- Animations use `transform` and `opacity`, and the cursors run in a single `requestAnimationFrame` loop.
+Bug fixes and accessibility or performance improvements are welcome.
+Read [CONTRIBUTING.md](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md) before you open a pull request.
 
-## Contributing
+## 📄 License
 
-Bug fixes and accessibility or performance improvements are welcome. Please read
-[CONTRIBUTING.md](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md) first.
+Code released under the [MIT License](LICENSE) © 2026 Brahmanand Mathpati.
+The portrait and personal content are excluded. See [NOTICE.md](NOTICE.md).
 
-## License
+---
 
-Code: [MIT](LICENSE) © 2026 Brahmanand Mathpati.
-The portrait photo and personal content are **not** covered by the MIT license. See [NOTICE.md](NOTICE.md).
+<div align="center">
 
-## Contact
+### Let's connect
 
-- Website: [personal-portfolio-brahma15.vercel.app](https://personal-portfolio-brahma15.vercel.app/#contact)
-- LinkedIn: [brahmanand-mathpati](https://www.linkedin.com/in/brahmanand-mathpati-b7a0a6334/)
-- GitHub: [@brahmanandmathpati](https://github.com/brahmanandmathpati)
+<a href="https://portfolio-one-fawn-ofar2z44rv.vercel.app/#contact"><img src="https://img.shields.io/badge/Website-f2431e?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
+<a href="https://www.linkedin.com/in/brahmanand-mathpati-b7a0a6334/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://github.com/brahmanandmathpati"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+
+<sub>If you like the agent build effect, a ⭐ on the repo is appreciated.</sub>
+
+</div>
