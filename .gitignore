@@ -1,0 +1,22 @@
+# environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# deployment tooling
+.vercel/
+.netlify/
+
+# dependencies and build output
+node_modules/
+dist/
+build/
+
+# editors, OS and logs
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
