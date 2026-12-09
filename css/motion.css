@@ -1,0 +1,124 @@
+/* Extra motion + contact details.
+   Delete this file and motion.js (and their two tags in index.html) to remove every effect added here. */
+
+/* scroll-progress fill on the left rail */
+.rail { background: rgba(242, 67, 30, 0.2); }
+.rail::after {
+  content: ""; position: absolute; inset: 0; background: var(--accent);
+  transform: scaleY(var(--p, 1)); transform-origin: top;
+}
+
+/* rotating phrase under the role */
+.cycle { font-family: var(--mono); font-size: 13px; color: var(--body); margin: -4px 0 14px; }
+.cycle b { color: var(--fg); font-weight: 600; }
+.caret {
+  display: inline-block; width: 7px; height: 14px; margin-left: 3px; vertical-align: -2px;
+  background: var(--accent); animation: caret 1s steps(1) infinite;
+}
+@keyframes caret { 50% { opacity: 0; } }
+
+/* hero: glow breathes, scan line sweeps the photo once it has built */
+.portrait::before { animation: breathe 6s ease-in-out infinite; }
+@keyframes breathe { 0%, 100% { opacity: 0.75; transform: scale(1); } 50% { opacity: 1; transform: scale(1.06); } }
+.portrait::after {
+  content: ""; position: absolute; left: 0; right: 0; top: 0; height: 2px; z-index: 3; opacity: 0; pointer-events: none;
+  background: linear-gradient(90deg, transparent, var(--blue), transparent); box-shadow: 0 0 18px var(--blue);
+}
+.portrait.scan::after { animation: scan 1.7s ease-out 1; }
+@keyframes scan { 0% { top: 0; opacity: 0; } 10%, 90% { opacity: 1; } 100% { top: 100%; opacity: 0; } }
+
+/* outline word strip that slides with scroll */
+.outline-strip { overflow: hidden; padding: 44px 0; border-bottom: 1px solid var(--line); }
+.outline-strip div {
+  display: flex; gap: 60px; width: max-content; white-space: nowrap; will-change: translate;
+  font-family: var(--display); font-size: clamp(70px, 12vw, 170px); line-height: 1; text-transform: uppercase;
+  -webkit-text-stroke: 1.5px #3a3a3a; color: transparent;
+}
+.outline-strip span:nth-child(even) { -webkit-text-stroke-color: var(--accent); }
+
+/* services: line draws under a row on hover */
+.svc li { position: relative; }
+.svc li::after {
+  content: ""; position: absolute; left: 14px; right: 14px; bottom: -1px; height: 1px;
+  background: var(--accent); transform: scaleX(0); transform-origin: left;
+  transition: transform 0.5s cubic-bezier(.2, .7, .2, 1);
+}
+@media (hover: hover) and (pointer: fine) { .svc li:hover::after { transform: scaleX(1); } }
+
+/* project cards: spotlight, drawn top line, lift */
+.card { position: relative; transition: translate 0.35s ease; }
+.card::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0; transition: opacity 0.35s ease;
+  background: radial-gradient(380px circle at var(--gx, 50%) var(--gy, 0%), rgba(242, 67, 30, 0.13), transparent 62%);
+}
+.card::after {
+  content: ""; position: absolute; left: 0; right: 0; top: -1px; height: 1px; background: var(--accent);
+  transform: scaleX(0); transform-origin: left; transition: transform 1s cubic-bezier(.2, .7, .2, 1);
+}
+.card.drawn::after { transform: scaleX(1); }
+@media (hover: hover) and (pointer: fine) {
+  .card:hover::before { opacity: 1; }
+  .card:hover { translate: 0 -6px; }
+}
+
+/* follower ring + click sparks */
+#ring {
+  position: fixed; left: 0; top: 0; width: 34px; height: 34px; margin: -17px 0 0 -17px; z-index: 95;
+  border: 1.5px solid var(--accent); border-radius: 50%; pointer-events: none; opacity: 0;
+  transition: width 0.25s, height 0.25s, margin 0.25s, background 0.25s, opacity 0.3s;
+}
+#ring.vis { opacity: 0.85; }
+#ring.big { width: 66px; height: 66px; margin: -33px 0 0 -33px; background: rgba(242, 67, 30, 0.14); }
+.spark { position: fixed; width: 6px; height: 6px; margin: -3px 0 0 -3px; border-radius: 50%; pointer-events: none; z-index: 96; }
+
+/* contact details: copy rows + static rows */
+.links .copy, .links .row {
+  display: flex; align-items: center; gap: 14px; width: 100%; min-height: 64px; padding: 14px 0; color: inherit;
+}
+.links .copy { background: none; border: 0; font: inherit; text-align: left; cursor: pointer; }
+.links .copy:hover { color: var(--accent); }
+.links .copy:hover i { border-color: var(--accent); }
+.links em {
+  margin-left: auto; font-family: var(--mono); font-size: 9px; font-style: normal; letter-spacing: 0.16em; color: var(--muted);
+}
+.links .copy:hover em { color: var(--accent); }
+.links span { flex: 1; }
+#toast {
+  position: fixed; left: 50%; bottom: 88px; z-index: 120; transform: translate(-50%, 14px);
+  background: var(--accent); color: #000; font-family: var(--mono); font-size: 11px; font-weight: 700; letter-spacing: 0.1em;
+  padding: 9px 16px; border-radius: 999px; opacity: 0; pointer-events: none; transition: opacity 0.3s, transform 0.3s;
+}
+#toast.on { opacity: 1; transform: translate(-50%, 0); }
+
+@media (prefers-reduced-motion: reduce) {
+  .portrait::before, .caret { animation: none; }
+  .card::after { transform: scaleX(1); transition: none; }
+  .svc li::after, .card, .card::before { transition: none; }
+  #ring { display: none; }
+}
+.reduce #ring { display: none; }
+
+/* transparent cut-out portrait: no box behind it, sits on the glow */
+.portrait img { background: none; object-fit: contain; object-position: center bottom; filter: grayscale(1) contrast(1.12) drop-shadow(0 0 40px rgba(0,0,0,.5)); }
+
+/* portrait polish: a little larger, crisp until the last stretch, soft floor shadow */
+.portrait { width: min(100%, 480px); }
+.portrait img {
+  -webkit-mask-image: linear-gradient(to bottom, #000 80%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 80%, transparent 100%);
+}
+
+/* hero buttons + odd last project card */
+.cta-row { display: flex; flex-wrap: wrap; gap: 10px; }
+.btn.ghost { background: transparent; color: var(--fg); box-shadow: inset 0 0 0 1px var(--chip); }
+.btn.ghost:hover { box-shadow: inset 0 0 0 1px var(--accent); color: var(--accent); filter: none; }
+.cards .card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.svc .price { white-space: normal; max-width: 14ch; }
+.svc li p { max-width: 70ch; }
+@media (max-width: 900px) { .cards .card:last-child:nth-child(odd) { grid-column: auto; } }
+
+/* tighter portrait crop: a touch larger so the face carries the hero */
+.portrait { width: min(100%, 500px); }
+
+/* sit the portrait lower in the hero (margin, so the scroll parallax is unaffected) */
+@media (min-width: 901px) { .portrait { margin-bottom: -64px; } }
